@@ -1,6 +1,6 @@
 # ArtyGebra
 
-| [--EN--](./README.md) | [TR](./README.tr.md) |
+| ~~[EN](./README.md)~~ | [TR](./README.tr.md) |
 
 **Where art meets mathematics.**
 
