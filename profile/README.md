@@ -4,7 +4,7 @@
 
 **Where art meets mathematics.**
 
-ArtyGebra is an open source project that makes regular photos look like pieces of mathematical art by using panrose tiling algorithm.
+ArtyGebra is an open source project that makes regular photos look like pieces of mathematical art by using penrose tiling algorithm.
 
 ## What we build
 
