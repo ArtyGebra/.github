@@ -24,10 +24,6 @@ We think mathematics is not just a science but also a means of expressing artist
 - **Creativity** — mathematical ideas without any restrictions on their artistic presentation;
 - **Education** — making complex mathematics accessible.
 
-## Technologies
-
-![Tech Stack](https://skillicons.dev/icons?i=svelte,ts,js,html,css,vite,docker,git)
-
 ## Get involved
 
 ArtyGebra welcomes mathematicians, artists, developers, educators or just some people who loves math and arts.
